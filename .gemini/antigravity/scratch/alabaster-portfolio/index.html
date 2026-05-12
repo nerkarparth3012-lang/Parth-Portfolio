@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ParthDev | Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Outfit:wght@400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+  <!-- Splash Screen -->
+  <div id="splash" class="splash-screen">
+    <div class="splash-content">
+      <h1 class="splash-text">Think Deep , Build Smart</h1>
+      <div class="splash-bar-container">
+        <div class="splash-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <!-- Orbiting Ring Cursor -->
+  <!-- Orbiting Ring Cursor -->
+  <div class="cursor-system">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring">
+      <div class="cursor-orbit-dot"></div>
+      <div class="cursor-orbit-dot"></div>
+      <div class="cursor-orbit-dot"></div>
+      <div class="cursor-orbit-dot"></div>
+      <div class="cursor-orbit-dot"></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="main-nav">
+    <div class="nav-pill">
+      <div class="nav-logo">
+        <span class="logo-text">Parth<span class="logo-accent">Dev</span></span>
+      </div>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <div class="nav-socials">
+          <a href="mailto:nerkarparth3012@gmail.com" class="nav-social-icon" title="Email Me">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+          <a href="https://github.com/nerkarparth3012-lang" target="_blank" class="nav-social-icon" title="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="https://www.linkedin.com/in/nerkarparth/" target="_blank" class="nav-social-icon" title="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="section hero">
+      <div class="hero-split">
+        <div class="hero-left">
+          <h1 class="hero-title">
+            <span class="title-line">
+              <span class="title-word reveal-text">Hi,</span>
+              <span class="title-word reveal-text">I'm</span>
+            </span>
+            <span class="title-line">
+              <span class="title-word reveal-text highlight">Parth</span>
+              <span class="title-word reveal-text highlight">Nerkar</span>
+            </span>
+          </h1>
+          <h2 class="hero-role reveal-text">
+            <span class="role-window" id="role-window">
+              <span class="role-text-item current">GenAI Innovator</span>
+            </span>
+          </h2>
+          <p class="hero-description reveal-text">
+            I am a Computer Science Student at the intersection of Generative AI and Full-Stack Engineering — crafting intelligent, scalable applications using Python, Django, and modern LLM frameworks. My focus is on transforming raw AI concepts into real-world tools that create genuine impact.
+          </p>
+          <div class="hero-cta reveal-text">
+            <a href="#projects" class="btn-primary magnetic-target shimmer-btn" data-magnetic>
+              <span class="btn-text">View Projects</span>
+              <span class="btn-shimmer"></span>
+            </a>
+            <a href="#contact" class="btn-secondary magnetic-target" data-magnetic>
+              Contact Me
+            </a>
+          </div>
+        </div>
+        <div class="hero-right reveal-scale">
+          <div class="profile-orbit-container">
+            <!-- Rotating ring -->
+            <div class="orbit-ring"></div>
+            <!-- Orbiting code symbols -->
+            <div class="orbit-symbol" style="--orbit-delay: 0s; --orbit-distance: 160px;"><span>&lt;/&gt;</span></div>
+            <div class="orbit-symbol" style="--orbit-delay: -2s; --orbit-distance: 170px;"><span>{ }</span></div>
+            <div class="orbit-symbol" style="--orbit-delay: -4s; --orbit-distance: 150px;"><span>( )</span></div>
+            <div class="orbit-symbol" style="--orbit-delay: -6s; --orbit-distance: 165px;"><span>&lt;&gt;</span></div>
+            <!-- Orbiting geometric particles -->
+            <div class="orbit-particle" style="--p-delay: 0s; --p-distance: 140px;"></div>
+            <div class="orbit-particle" style="--p-delay: -1.5s; --p-distance: 175px;"></div>
+            <div class="orbit-particle" style="--p-delay: -3s; --p-distance: 155px;"></div>
+            <div class="orbit-particle orbit-particle--diamond" style="--p-delay: -4.5s; --p-distance: 180px;"></div>
+            <div class="orbit-particle orbit-particle--diamond" style="--p-delay: -2.5s; --p-distance: 145px;"></div>
+            <!-- Circular photo -->
+            <div class="profile-circle">
+              <img src="/images/profile.png" alt="Parth Nerkar" class="profile-image" />
+            </div>
+            <!-- Status badge -->
+            <div class="status-badge">
+              <div class="status-dot"></div>
+              <span class="status-text">Available for projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <canvas id="hero-canvas" class="hero-canvas"></canvas>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>My background and journey</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">About</span> <span class="reveal-text">Me</span></h2>
+      </div>
+      <div class="about-card-wrapper reveal-scale">
+        <div class="animated-border-card">
+          <div class="about-content">
+            <p class="about-text-new">
+              I am a Diploma graduate in Computer Science & Engineering, currently pursuing my BTech in Computer Science & Design — building on a strong technical foundation across C, C++, Java, Python, and Full-Stack Engineering developed during my diploma years. During my diploma, I also completed a hands-on Internship in Python and Django, where I gained real-world experience in building and deploying full-stack web applications — turning classroom knowledge into production-level skills.
+            </p>
+            <p class="about-text-new">
+              Today, my primary focus has shifted toward Generative AI — exploring Large Language Models, Prompt Engineering, RAG pipelines, and AI-powered application development using Python and Django. I sit at the intersection of classical software engineering and modern AI — where full-stack development meets intelligent automation. My goal is to move beyond just writing code and start building AI-driven real-world tools that are scalable, purposeful, and impactful.
+            </p>
+            <p class="about-text-new">
+              From mastering programming fundamentals to completing a real-world internship to now engineering with LLMs and GenAI frameworks — I am on a mission to turn complex AI concepts into production-ready solutions. Currently exploring opportunities where I can contribute as a Generative AI Developer and grow at the cutting edge of intelligent systems.
+            </p>
+
+            <div class="about-details-grid">
+              <div class="detail-item">
+                <span class="detail-label">Name</span>
+                <span class="detail-value">Parth Nerkar</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Email</span>
+                <span class="detail-value">nerkarparth3012@gmail.com</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Nashik, Maharashtra, India</span>
+              </div>
+              <div class="detail-item" style="justify-content: flex-end;">
+                <a href="#" class="btn-primary magnetic-target shimmer-btn" data-magnetic style="width: fit-content; padding: 0.8rem 1.5rem; font-size: 0.95rem;">
+                  <span class="btn-text">View Resume</span>
+                  <span class="btn-shimmer"></span>
+                </a>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Availability</span>
+                <span class="detail-value text-green">Open to Opportunities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Excellence Section -->
+    <section id="academic" class="section academic-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>scholastic activities</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">Academic</span> <span class="reveal-text">Excellence</span></h2>
+      </div>
+      <div class="academic-grid-tabular" id="academic-container">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>Technologies I work with</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">My</span> <span class="reveal-text">Skills</span></h2>
+      </div>
+      <div class="about-card-wrapper reveal-scale">
+        <div class="animated-border-card">
+          <div class="about-content" style="padding: 3rem;">
+            <div class="skills-grid" id="skills-container">
+              <!-- Two rows injected via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section work-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>Some of my recent work</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">Featured</span> <span class="reveal-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid-3col">
+        <!-- Project 1 -->
+        <article class="project-card-v2 glass-panel reveal-scale">
+          <div class="project-image-wrapper">
+            <img src="/images/cruxia.png" alt="Cruxia Workspace UI" class="project-img" />
+          </div>
+          <div class="project-info-side">
+            <h3 class="project-title">Cruxia Workspace</h3>
+            <p class="project-desc">Cruxia Workspace is an advanced, multi-agent AI productivity ecosystem developed specifically for the Hack2Skill Gen AI Hackathon. Designed as a unified command center for high-performance professionals, Cruxia bridges the critical gap between fragmented planning and deep-focus execution. It isn't just a simple dashboard.</p>
+            <div class="project-tags">
+              <span class="service-tag">fastapi</span>
+              <span class="service-tag">PostgreSQL 15</span>
+              <span class="service-tag">Python</span>
+              <span class="service-tag">pytest</span>
+              <span class="service-tag">Pydantic v2</span>
+              <span class="service-tag">Docker</span>
+              <span class="service-tag">HTML/CSS/JS</span>
+            </div>
+            <a href="https://github.com/nerkarparth3012-lang/-Gen-AI-Hackathon-by-Hack2Skill-" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Code">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>Code</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card-v2 glass-panel reveal-scale">
+          <div class="project-image-wrapper">
+            <img src="/images/emotion.png" alt="Emotion-Aware Encryption UI" class="project-img" />
+          </div>
+          <div class="project-info-side">
+            <h3 class="project-title">Emotion-Aware Encryption</h3>
+            <p class="project-desc">Emotion-Aware Encryption is an innovative AI-driven security system designed to detect and respond to human emotions while preserving privacy. The system analyzes emotional patterns from user interactions without directly reading the actual text content. By combining machine learning, emotional intelligence.</p>
+            <div class="project-tags">
+              <span class="service-tag">Python</span>
+              <span class="service-tag">Flask</span>
+              <span class="service-tag">NLTK</span>
+              <span class="service-tag">cryptography</span>
+              <span class="service-tag">Vanilla JavaScript</span>
+              <span class="service-tag">HTML5/CSS3</span>
+            </div>
+            <a href="https://github.com/nerkarparth3012-lang/Emotion-Encryption-Hackathon-Project" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Code">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>Code</span>
+            </a>
+          </div>
+        </article>
+        
+        <!-- Project 3 -->
+        <article class="project-card-v2 glass-panel reveal-scale">
+          <div class="project-image-wrapper">
+            <img src="/images/hotel.png" alt="Hotel Management System UI" class="project-img" />
+          </div>
+          <div class="project-info-side">
+            <h3 class="project-title">Hotel Management System</h3>
+            <p class="project-desc">The Sponsored Hotel Management System is a full-stack web application designed to simplify and automate the complete operations of a hotel. From guest room bookings to banquet hall reservations and babysitter services, the system offers an all-in-one digital solution for both customers and hotel management staff.</p>
+            <div class="project-tags">
+              <span class="service-tag">HTML5</span>
+              <span class="service-tag">CSS3</span>
+              <span class="service-tag">Bootstrap</span>
+              <span class="service-tag">JavaScript</span>
+              <span class="service-tag">jQuery</span>
+              <span class="service-tag">PHP</span>
+              <span class="service-tag">MySQL</span>
+              <span class="service-tag">Apache</span>
+            </div>
+            <a href="https://github.com/nerkarparth3012-lang/Hotel-Management-System-Sponsored-" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View Code">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>Code</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>My professional journey</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">Experience</span></h2>
+      </div>
+      <div class="timeline-alternating">
+        <!-- Experience Item 1 -->
+        <div class="timeline-item right reveal-scale">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content animated-border-card">
+            <div class="about-content experience-box-content">
+              <h3 class="timeline-title">Technical Team Co-Head</h3>
+              <span class="timeline-date">MET Bhujbal Knowledge City | July 2025 - Present</span>
+              <p class="timeline-desc">Leading technical initiatives and coordinating between cross-functional teams to develop department-level projects. Focusing on bridging technical execution with strategic goals.</p>
+              <div class="project-tags" style="margin-top: 1rem; justify-content: flex-start;">
+                <span class="service-tag">Leadership</span>
+                <span class="service-tag">Team Management</span>
+                <span class="service-tag">Strategic Planning</span>
+                <span class="service-tag">Technical Coordination</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Experience Item 2 -->
+        <div class="timeline-item left reveal-scale">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content animated-border-card">
+            <div class="about-content experience-box-content">
+              <h3 class="timeline-title">Python Django Intern</h3>
+              <span class="timeline-date">Sumago Infotech Pvt. Ltd. | June 2024 - July 2024</span>
+              <p class="timeline-desc">Developed backend services for web applications during my diploma. Mastered the Django ORM, authentication systems, and database management with PostgreSQL.</p>
+              <div class="project-tags" style="margin-top: 1rem; justify-content: flex-start;">
+                <span class="service-tag">Python</span>
+                <span class="service-tag">Django</span>
+                <span class="service-tag">PostgreSQL</span>
+                <span class="service-tag">REST APIs</span>
+                <span class="service-tag">ORM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Experience Item 3 -->
+        <div class="timeline-item right reveal-scale">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content animated-border-card">
+            <div class="about-content experience-box-content">
+              <h3 class="timeline-title">CESA Team Member</h3>
+              <span class="timeline-date">R. C. Patel Polytechnic | Aug 2024 - April 2025</span>
+              <p class="timeline-desc">Driven by a purpose-first mindset to organize diverse technical workshops and competitions; successfully aligned event agendas with CESA’s strategic vision to bridge the gap between academic learning and industry standards.</p>
+              <div class="project-tags" style="margin-top: 1rem; justify-content: flex-start;">
+                <span class="service-tag">Event Management</span>
+                <span class="service-tag">Workshops</span>
+                <span class="service-tag">Networking</span>
+                <span class="service-tag">Teamwork</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header text-center">
+        <div class="animated-border-tag-wrapper reveal-text">
+          <div class="animated-border-tag">
+            <span>Let's work together</span>
+          </div>
+        </div>
+        <h2 class="section-title"><span class="reveal-text">Get In</span> <span class="reveal-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <!-- Contact Details and Form -->
+        <div class="contact-card animated-border-card reveal-scale">
+          <div class="contact-card-content about-content">
+            <h3 class="contact-subtitle">Contact Information</h3>
+            <div class="contact-methods">
+              <!-- Email -->
+              <a href="mailto:nerkarparth3012@gmail.com" class="contact-method-item magnetic-target" data-magnetic>
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-details"><span class="contact-label">Email</span><span class="contact-value">nerkarparth3012@gmail.com</span></div>
+              </a>
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/nerkarparth/" target="_blank" class="contact-method-item magnetic-target" data-magnetic>
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div class="contact-details"><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/nerkarparth</span></div>
+              </a>
+              <!-- GitHub -->
+              <a href="https://github.com/nerkarparth3012-lang" target="_blank" class="contact-method-item magnetic-target" data-magnetic>
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="contact-details"><span class="contact-label">GitHub</span><span class="contact-value">github.com/nerkarparth3012-lang</span></div>
+              </a>
+            </div>
+
+            <!-- Current Status -->
+            <div class="current-status-box">
+              <h3 class="contact-subtitle" style="margin-bottom: 1rem; margin-top: 2rem;">Current Status</h3>
+              <div class="status-indicator-wrap">
+                <div class="status-dot-pulse"></div>
+                <p>Open to opportunities in <strong>Gen AI Engineer</strong>, <strong>Full-Stack Developer</strong>, and <strong>Python Developer</strong>!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card animated-border-card reveal-scale">
+          <div class="contact-card-content about-content">
+            <h3 class="contact-subtitle">Send Me a Message</h3>
+            <form class="contact-form" id="contact-form">
+              <input type="text" name="user_name" placeholder="Your Name" class="form-input" required />
+              <input type="email" name="user_email" placeholder="Your Email" class="form-input" required />
+              <input type="text" name="subject" placeholder="Subject" class="form-input" required />
+              <textarea name="message" placeholder="Your Message" class="form-input form-textarea" required></textarea>
+              <button type="submit" class="submit-btn magnetic-target" data-magnetic>
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Overlay -->
+    <div id="success-overlay" class="success-overlay">
+      <div class="success-card glass-panel">
+        <div class="success-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h3 class="success-title">Message Sent!</h3>
+        <p class="success-text">Thank you for reaching out. I'll get back to you shortly.</p>
+        <button id="close-success" class="btn-primary">Close</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-copy">© 2026 ParthDev. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://github.com/nerkarparth3012-lang" target="_blank" class="social-icon magnetic-target" data-magnetic><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="https://www.linkedin.com/in/nerkarparth/" target="_blank" class="social-icon magnetic-target" data-magnetic><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
